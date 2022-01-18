@@ -26,10 +26,10 @@ tiktok:
     - "dixiedamelio"
 ```
 
-botToken: Your discord bot token
-ownerID: The user ID of the user who should be considered the owner of the bot
-socialCreditDatabase: An object containing information relating to a PostgreSQL database
-lavalink: An object containing information relating to Lavalink instance. Required for voice functionality
+* botToken: Your discord bot token
+* ownerID: The user ID of the user who should be considered the owner of the bot
+* socialCreditDatabase: An object containing information relating to a PostgreSQL database
+* lavalink: An object containing information relating to Lavalink instance. Required for voice functionality
 
 tiktok:
 * xKhronos: Your TikTok x-khronos header
